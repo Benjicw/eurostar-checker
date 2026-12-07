@@ -47,6 +47,6 @@ jobs:
           EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
           EMAIL_RECIPIENT: ${{ secrets.EMAIL_RECIPIENT }}
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
-          CHECK_DATES: ${{ github.event.inputs.dates || '2026-07-04,2026-07-05' }}
-          CHECK_ROUTES: ${{ github.event.inputs.routes || 'Paris → London' }}
+          CHECK_DATES: ${{ github.event.inputs.dates || '2026-12-16, 2026-12-17, 2026-12-18' }}
+          CHECK_ROUTES: ${{ github.event.inputs.routes || 'London → Paris' }}
         run: python checker.py
