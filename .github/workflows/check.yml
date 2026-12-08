@@ -2,17 +2,17 @@ name: Eurostar Snap Checker
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       dates:
         description: 'Dates to check (comma separated, YYYY-MM-DD)'
         required: true
-        default: '2026-07-04,2026-07-05'
+        default: '2026-12-16, 2026-12-17, 2026-12-185'
       routes:
         description: 'Routes to check (comma separated)'
         required: true
-        default: 'Paris → London,Lille → London'
+        default: 'London → Paris,London → Lille'
         type: choice
         options:
           - 'Paris → London'
